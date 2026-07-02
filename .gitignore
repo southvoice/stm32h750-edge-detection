@@ -1,0 +1,23 @@
+# Keil build outputs
+MDK-ARM/CVersion/
+MDK-ARM/*.lst
+MDK-ARM/*.hex
+MDK-ARM/*.axf
+MDK-ARM/*.dep
+MDK-ARM/JLink*
+*.o
+*.crf
+*.d
+*.elf
+*.out
+*.build_log.htm
+
+# Editor temp files
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
